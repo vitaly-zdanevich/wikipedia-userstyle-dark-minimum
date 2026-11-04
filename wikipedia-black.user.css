@@ -1,7 +1,7 @@
 /* ==UserStyle==
 @name           Wikipedia and sister projects: black, minimal
 @namespace      https://github.com/vitaly-zdanevich/wikipedia-userstyle-dark-minimum
-@version        1.23.0
+@version        1.24.0
 @description    Black, remove elements that I do not need.
 @author         Vitaly Zdanevich
 ==/UserStyle== */
@@ -169,6 +169,10 @@ a[title='Log out'],
 
 #transcodestatus, /* "Transcode status" https://commons.wikimedia.org/wiki/File:＂Мор_2＂_и_хоррор_＂Тук-Тук-Тук＂._Интервью_с_Николаем_Дыбовским,_ЧАСТЬ_2_(un9Byyca8YI).webm */
 #globalusage, /* "File usage on other wikis" */
+
+.comment.comment--without-parentheses:before,
+.comment.comment--without-parentheses:after,
+/* Parentheses drop around a commit message https://ru.wikipedia.org/w/index.php?title=Служебная:Вклад/Vitaly_Zdanevich&target=Vitaly+Zdanevich */
 
 .mw-newarticletext div[style*='background:#F8FFFF']:first-child /* Help text in Wiktionary edit screen */
 {
